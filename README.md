@@ -251,11 +251,10 @@ This project is licensed under the MIT License — see `LICENSE` for details.
 
 ## References
 
-[1] A. Felfernig, V.M. Le, D. Garber, S. Lubos, T.N.T. Tran. Automated Testing and Debugging of Configuration Knowledge Bases With Direct Diagnosis. *Journal of Intelligent Information Systems*, 2026. Accepted for publication; volume, pages and DOI to follow.
+[1] A. Felfernig, V.M. Le, D. Garber, S. Lubos, T.N.T. Tran. Automated Testing and Debugging of Configuration Knowledge Bases With Direct Diagnosis. *Journal of Intelligent Information Systems*, 2026. https://doi.org/10.1007/s10844-026-01090-3
 
 ## Citing this repository
 
 If you use this code or dataset, please cite the article above. `CITATION.cff`
 in the repository root carries the same metadata in machine-readable form and
-drives GitHub's "Cite this repository" button. Both will be updated with the
-DOI once the article is published.
+drives GitHub's "Cite this repository" button.
